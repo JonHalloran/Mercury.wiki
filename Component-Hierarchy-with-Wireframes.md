@@ -9,7 +9,6 @@
   * SessionForm
 
 ## Dashboard
-* Profile Tabs
 * UserSummaryConatainer
   * UserSummary
 * ActivityFeedConatainer
