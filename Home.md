@@ -1,3 +1,3 @@
 Welcome to the Mercury wiki!
 
-#Mercury Design Documents
+# Mercury Design Document
