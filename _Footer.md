@@ -1,2 +1,2 @@
 High Andres
-![Waving fox](https://giphy.com/gifs/animated-hello-waving-bcKmIWkUMCjVm)
+![Waving fox](https://media.giphy.com/media/bcKmIWkUMCjVm/giphy.gif)
