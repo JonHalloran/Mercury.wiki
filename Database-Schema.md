@@ -25,6 +25,7 @@ Course
 |name| string| index|
 |user_id| int| FK >- User.id|
 |description| text| unique|
+|image_url|string||
 
 CourseGPS
 -
