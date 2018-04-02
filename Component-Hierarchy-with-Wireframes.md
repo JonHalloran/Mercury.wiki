@@ -19,7 +19,7 @@
       * CompletedRuns
     * StatusUpdatesContainer
       * StatusUpdates
-![https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/Dashboard.png](Dashboard Wireframe)
+![Dashboard Wireframe](https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/Dashboard.png)
 
 ## Create Route
 * MapContainer
