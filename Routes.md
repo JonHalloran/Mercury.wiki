@@ -54,3 +54,11 @@
   * Login/Session Page
 * '/create_route/'
   * Create route page
+* '/friends/'
+  * Friends page showing previous friends
+* '/friends/search/'
+  * Friends page showing search for friends
+* '/search_routes/(search criteria)/'
+  * A search for routes matching search criteria
+* '/workout/:workoutId/'
+  * A page showing information for a specific workout along with its comments
