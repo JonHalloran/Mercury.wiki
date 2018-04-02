@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     courses: {
@@ -15,7 +16,6 @@
         img_url: "2.url"
       }
     }
-
     users: {
       1: {
         id: 1
@@ -68,15 +68,15 @@
 
   ui: {
     loading: true/false
-    // TODO: figure this out
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank", "I coppied this becuase we havn't covered Redux user auth yet"],
+    commentForm: ["Comment body cannot be blank"],
   },
   session: {
     id: 57,
-    username: "blue_hawk_copied_from_bluebird",
-    img_url: "I genuinely don't understand what need "
+    username: "name_of_user",
+    img_url: "image.url"
   }
 }
+```
