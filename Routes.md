@@ -48,3 +48,9 @@
 
 
 # Frontend
+* '/'
+  * Will correspond to splash page or dashboard depending on login status.
+* '/login'
+  * Login/Session Page
+* '/create_route/'
+  * Create route page
