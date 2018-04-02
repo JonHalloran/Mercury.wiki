@@ -7,6 +7,8 @@
 ## Sessions
 * SessionFormContainer
   * SessionForm
+![Sessions Wireframe](https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/Login.png)
+
 
 ## Dashboard
 * UserSummaryConatainer
@@ -17,6 +19,7 @@
       * CompletedRuns
     * StatusUpdatesContainer
       * StatusUpdates
+![https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/Dashboard.png](Dashboard Wireframe)
 
 ## Create Route
 * MapContainer
@@ -27,6 +30,7 @@
     * LocationSearch
     * RouteDetails
     * DirectionsAndNotes
+![Create Route Wireframe](https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/Create%20Route.png)
 
 ## Friends
 * FriendsController
@@ -35,6 +39,7 @@
     * ShowFriends
     * FindFriends
     * InviteFriends
+![Friends Wireframe](https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/Friends.png)
 
 ## Search Routes
 * SearchForm
@@ -47,6 +52,7 @@
 ## Route
 * RouteContainer
   * Route
+![Route Show Page](https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/RouteShowPage.png)
 
 ## Workout
 * WorkoutContainer
