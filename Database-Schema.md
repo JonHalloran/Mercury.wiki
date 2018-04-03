@@ -10,7 +10,7 @@ users
 |session_token |string |index, not null, unique |
 |total_distance| float| not null |
 
-index on username and session_token, unique: true
+* index on username and session_token, unique: true
 
 friendships
 -
@@ -20,8 +20,8 @@ friendships
 |user_id1| int| not null, foreign key |
 |user_id2| int| not null, foreign key |
 
-user_id1 and user_id2 refer to users table\
-Index on combination of user_id1 and user_id2, unique: true
+* user_id1 and user_id2 refer to users table\
+* Index on combination of user_id1 and user_id2, unique: true
 
 courses
 -
@@ -32,8 +32,8 @@ courses
 |user_id| int| not null, foreign key |
 |description| text| unique|
 
-user_id refers to users table\
-Index on name
+* user_id refers to users table\
+* Index on name
 
 courselocations
 -
@@ -45,8 +45,8 @@ courselocations
 |logitude |flaot|not null |
 |latitude| float|not null |
 
-course_id refers to courses table\
-Index on course_id
+* course_id refers to courses table\
+* Index on course_id
 
 runs
 -
@@ -57,9 +57,9 @@ runs
 |course_id |int| not null, foreign key |
 |date| date| not null|
 
-course_id refers to courses table\
-user_id refers to users table\
-Index on user_id and course_id
+* course_id refers to courses table\
+* user_id refers to users table\
+* Index on user_id and course_id
 
 comments
 -
@@ -70,7 +70,7 @@ user_id |int |not null, foreign key |
 run_id| int |not null, foreign key |
 body |text| not null |
 
-user_id refers to users table\
-run_id refers to runs table\
+* user_id refers to users table\
+* run_id refers to runs table\
 
 Note: All db have timestamps
