@@ -1,12 +1,14 @@
 Welcome to the Mercury wiki!
 
 # Mercury Design Document
-[Component Hierarchy with Wireframes](https://github.com/JonHalloran/Mercury/wiki/Component-Hierarchy-with-Wireframes)
+[Live Version](http://google.com)
 
-[Database Schema](https://github.com/JonHalloran/Mercury/wiki/Database-Schema)
+* [Component Hierarchy with Wireframes](https://github.com/JonHalloran/Mercury/wiki/Component-Hierarchy-with-Wireframes)
 
-[MVP List](https://github.com/JonHalloran/Mercury/wiki/MVP-List)
+* [Database Schema](https://github.com/JonHalloran/Mercury/wiki/Database-Schema)
 
-[Routes](https://github.com/JonHalloran/Mercury/wiki/Routes)
+* [MVP List](https://github.com/JonHalloran/Mercury/wiki/MVP-List)
 
-[Sample State](https://github.com/JonHalloran/Mercury/wiki/Sample-State)
+* [Routes](https://github.com/JonHalloran/Mercury/wiki/Routes)
+
+* [Sample State](https://github.com/JonHalloran/Mercury/wiki/Sample-State)
