@@ -55,6 +55,8 @@
   * Login/Session Page
 * `/create_route/`
   * Create route page
+* `/route/:routeId`
+  * For showing information on a route
 * `/friends/`
   * Friends page showing previous friends
 * `/friends/search/`
