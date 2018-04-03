@@ -1,49 +1,49 @@
 # Backend
-* `/`
+* `Get /`
   * Goes to root html page
 
 ### Api::UsersController
-* `/api/users/` - POST
+* `POST /api/users/`
   * Create new user
-* `/api/users/:id/` - PATCH
+* `PATCH /api/users/:id/` 
   * Update user information
-* `/api/users/:id/` - GET
+* `GET /api/users/:id/`
   * Get specific user information
-* `/api/users/` - GET
+* `GET /api/users/` 
   * Get information for a list of users (needed for finding friends)
 
 ### Api::SessionController
-* `/api/session/` - POST
+* `POST /api/session/`
   * Create new session (login)
-* `/api/session/:id` - DELETE
+* `DELETE /api/session/:id`
   * Logout
 
 ### Api::RoutesController
-* `/api/routes/` - GET
+* `GET /api/routes/`
   * Get information for many routes
-* `/api/routes/:id` - GET
+* `GET /api/routes/:id`
   * Get information for a specific route
-* `/api/routes/` - POST
+* `POST /api/routes/`
   * Create new route
 
 ### Api::WorkoutsController
-* `/api/routes/:routeId/workouts` - GET
+* `GET /api/routes/:routeId/workouts`
   * Get information for all workouts of a given route
-* `api/workouts/:id` - GET
+* `GET api/workouts/:id`
   * Get information about a specific workout
-* `/api/routes/:id/workouts` - POST
+* `POST /api/routes/:id/workouts`
   * Create a new workout base on given route
 
 ###Api::CommentsController
-* `/api/workouts/:id/comments` - GET
+* `GET /api/workouts/:id/comments`
   * Get all comments for a specific workout
-* `/api/workouts/:id/comments` - POST
+* `POST /api/workouts/:id/comments`
   * Comment on a specific workout
-* `/api/comments/:id` - GET
+* `GET /api/comments/:id`
   * Get information for a specific comment
-* `/api/comments/:id` - PATCH
+* `PATCH /api/comments/:id`
   * Update a specific comment
-* `/api/comments/:id` - DELETE
+* `DELETE /api/comments/:id`
   * Delete a comment
 
 
