@@ -48,7 +48,7 @@ courselocations
 course_id refers to courses table\
 Index on course_id
 
-workouts
+runs
 -
 |key|type|note|
 |----|----|----|
@@ -67,10 +67,10 @@ comments
 |----|----|----|
 |id |int |pk|
 user_id |int |not null |
-workout_id| int |not null |
+run_id| int |not null |
 body |text| not null |
 
 user_id refers to users table\
-workout_id refers to workouts table\
+run_id refers to runs table\
 
 Note: All db have timestamps
