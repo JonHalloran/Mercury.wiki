@@ -21,11 +21,13 @@
         id: 1
         username: "name"
         photo_url: "3.url"
+        workout_ids: [2]
       }
       2: {
         id: 2
         username: "name2"
         photo_url: "4.url"
+        workout_ids: [1]
       }
     }
 
