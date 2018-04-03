@@ -30,6 +30,7 @@
 ![Dashboard Wireframe](https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/Dashboard.png)
 
 ## Create Route
+* Route: `#/create_route/`
 * MapContainer
   * Map
     * MapControlToolbar
@@ -41,6 +42,7 @@
 ![Create Route Wireframe](https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/Create%20Route.png)
 
 ## Friends
+* Route: `#/friends/` or `#/friends/search/`
 * FriendsController
   * Friends
     * FriendsTabs
@@ -50,6 +52,7 @@
 ![Friends Wireframe](https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/Friends.png)
 
 ## Search Routes
+* Route: `#/routes/(search criteria)/`
 * SearchForm
 * MapResultsContainer
   * MapResults
@@ -58,11 +61,13 @@
     * ListReultsItem
 
 ## Route
+* Route: `#/route/:routeId/`
 * RouteContainer
   * Route
 ![Route Show Page](https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/RouteShowPage.png)
 
 ## Workout
+* Route: `/workout/:workoutId/`
 * WorkoutContainer
   * Workout
   * Comments
