@@ -60,5 +60,5 @@
   * Friends page showing search for friends
 * `/search_routes/(search criteria)/`
   * A search for routes matching search criteria
-* `/workout/:workoutId/`
+* `/workout/:workout_id/`
   * A page showing information for a specific workout along with its comments
