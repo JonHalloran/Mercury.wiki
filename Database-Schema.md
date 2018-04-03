@@ -3,14 +3,15 @@
 |key|type|note|
 |----|----|----|
 |id |int |PK|
-|username| string| index, not null, unique| 
-|email| string| not null, unique |
+|email| string| index, not null, unique |
+|first_name| string| not null| 
+|last_name| string| not null|
 |photo_url |string|not null |
 |password_digest| string|not null |
 |session_token |string |index, not null, unique |
 |total_distance| float| not null |
 
-* index on username and session_token, unique: true
+* index on email and session_token, unique: true
 
 `friendships`
 -
