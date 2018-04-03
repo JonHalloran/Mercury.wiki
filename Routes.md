@@ -1,5 +1,5 @@
 # Backend
-* `Get /`
+* `GET /`
   * Goes to root html page
 
 ### Api::UsersController
