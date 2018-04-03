@@ -27,17 +27,17 @@
   * Create new route
 
 ### Api::WorkoutsController
-* `GET /api/routes/:routeId/workouts`
+* `GET /api/routes/:route_id/workouts`
   * Get information for all workouts of a given route
 * `GET api/workouts/:id`
   * Get information about a specific workout
-* `POST /api/routes/:id/workouts`
+* `POST /api/routes/:route_id/workouts`
   * Create a new workout base on given route
 
 ###Api::CommentsController
-* `GET /api/workouts/:id/comments`
+* `GET /api/workouts/:workout_id/comments`
   * Get all comments for a specific workout
-* `POST /api/workouts/:id/comments`
+* `POST /api/workouts/:workout_id/comments`
   * Comment on a specific workout
 * `GET /api/comments/:id`
   * Get information for a specific comment
