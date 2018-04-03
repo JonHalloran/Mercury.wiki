@@ -4,13 +4,21 @@
   * Main (All other components rendered here)
   * Footer 
 
+## NavBar
+* SessionBarContainer
+  * Session Buttons
+    * state: session
+    
+
 ## Sessions
 * SessionFormContainer
+* Route: `#/login/`
   * SessionForm
 ![Sessions Wireframe](https://github.com/JonHalloran/Mercury/blob/master/app/assets/images/Wireframes/Login.png)
 
 
 ## Dashboard
+* Route: `/`
 * UserSummaryConatainer
   * UserSummary
 * ActivityFeedConatainer
