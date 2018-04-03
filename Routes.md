@@ -35,6 +35,7 @@
   * Create a new workout base on given route
 
 ###Api::CommentsController
+
 * `GET /api/workouts/:workout_id/comments`
   * Get all comments for a specific workout
 * `POST /api/workouts/:workout_id/comments`
