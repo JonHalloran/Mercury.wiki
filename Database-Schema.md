@@ -1,4 +1,4 @@
-users
+`users`
 -
 |key|type|note|
 |----|----|----|
@@ -12,7 +12,7 @@ users
 
 * index on username and session_token, unique: true
 
-friendships
+`friendships`
 -
 |key|type|note|
 |----|----|----|
@@ -23,7 +23,7 @@ friendships
 * user_id1 and user_id2 refer to users table\
 * Index on combination of user_id1 and user_id2, unique: true
 
-courses
+`courses`
 -
 |key|type|note|
 |----|----|----|
@@ -35,7 +35,7 @@ courses
 * user_id refers to users table\
 * Index on name
 
-courselocations
+`courselocations`
 -
 |key|type|note|
 |----|----|----|
@@ -48,7 +48,7 @@ courselocations
 * course_id refers to courses table\
 * Index on course_id
 
-runs
+`runs`
 -
 |key|type|note|
 |----|----|----|
@@ -61,7 +61,7 @@ runs
 * user_id refers to users table\
 * Index on user_id and course_id
 
-comments
+`comments`
 -
 |key|type|note|
 |----|----|----|
