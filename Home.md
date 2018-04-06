@@ -1,7 +1,7 @@
 Welcome to the Mercury wiki!
 
 # Mercury Design Document
-[Live Version](http://google.com)
+[Live Version](https://mercury-jh.herokuapp.com/)
 
 * [Component Hierarchy with Wireframes](https://github.com/JonHalloran/Mercury/wiki/Component-Hierarchy-with-Wireframes)
 
